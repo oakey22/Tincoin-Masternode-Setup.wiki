@@ -8,7 +8,9 @@ Recommended VPS size: 512mb or 1gb RAM
 
 It must be Ubuntu 16.04 (Xenial)
 
-Make sure you have a transaction of exactly 1000 TIN in your desktop cold wallet.
+Make sure you have a transaction of exactly 1000 TIN in your desktop cold wallet. This is done by sending yourself 1000 Tin in a single transaction.
+
+
 
 **# Cold Wallet Setup Part 1**
 
@@ -80,3 +82,5 @@ Run the command:
 `masternode start-alias mn1`
 
 Congratulations, your setup should now be complete! Ask for help in [discord](https://discord.gg/Kxm8TDA) if you need.
+
+You may see WATCHDOG_EXPIRED till the network picks up the node. This may take around 2 hours.

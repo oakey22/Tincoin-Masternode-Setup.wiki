@@ -65,9 +65,9 @@ Go the the tab at the bottom that says "Settings"
 
 Click "Open Masternode Configuration File"
 
-Add a line to the bottom of the file using the VPS IP (with port 6270), private key, txid and vout:
+Add a line to the bottom of the file using the VPS IP (with port 9859), private key, txid and vout:
 
-`mn1 1.2.3.4:6270 7xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx 2345678xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx 0` 
+`mn1 1.2.3.4:9859 7xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx 2345678xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx 0` 
 
 Save the file, exit your wallet and reopen your wallet.
 

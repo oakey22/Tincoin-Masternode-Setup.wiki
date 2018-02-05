@@ -30,8 +30,6 @@ This is your private key, keep it safe, do not share with anyone.
 
 Log into your VPS
 
-Windows users follow this guide to log into your VPS.
-
 Copy command into the VPS command line and hit enter:
 
 `wget https://raw.githubusercontent.com/oakey22/Tincoin-Masternode-Setup/master/tincoin-install.sh && chmod +x `

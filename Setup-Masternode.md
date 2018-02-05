@@ -1,0 +1,84 @@
+Welcome to the Tincoin-Masternode-Setup wiki!
+
+**# Preperation**
+
+Get a VPS from a provider like DigitalOcean, Vultr, Linode, etc.
+
+Recommended VPS size: 512mb or 1gb RAM
+
+It must be Ubuntu 16.04 (Xenial)
+
+Make sure you have a transaction of exactly 1000 TIN in your desktop cold wallet.
+
+**# Cold Wallet Setup Part 1**
+
+Open your wallet on your desktop.
+
+Go to the tab at the bottom that says "Tools"
+
+Go to the tab at the top that says "Console"
+
+Run the following command: masternode genkey
+
+You should see a long key that starts with 7:
+
+`7xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx`
+
+This is your private key, keep it safe, do not share with anyone.
+
+**# VPS Setup**
+
+Log into your VPS
+
+Windows users follow this guide to log into your VPS.
+
+Copy command into the VPS command line and hit enter:
+
+`wget https://raw.githubusercontent.com/oakey22/Tincoin-Masternode-Setup/master/tincoin-install.sh && chmod +x `
+`tincoin-install.sh && ./tincoin-install.sh`
+
+When prompted, enter your private key from before.
+
+You will be asked for your VPS IP and a few other questions.
+
+
+The installation should finish successfully. Ask for help in discord if it doesn't.
+
+
+**# Cold Wallet Setup Part 2**
+
+Open your wallet on your desktop.
+
+Go to the tab at the bottom that says "Tools"
+
+Go to the tab at the top that says "Console"
+
+Run the following command: masternode outputs
+
+You should see output like the following if you have a transaction with exactly 1000 TIN:
+`{`
+    `"12345678xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx": "0"`
+`}`
+
+
+The value on the left is your txid and the right is the vout
+
+Go the the tab at the bottom that says "Settings"
+
+Click "Open Masternode Configuration File"
+
+Add a line to the bottom of the file using the VPS IP (with port 6270), private key, txid and vout:
+
+`mn1 1.2.3.4:6270 7xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx 2345678xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx 0` 
+
+Save the file, exit your wallet and reopen your wallet.
+
+Go to the tab at the bottom that says "Tools"
+
+Go to the tab at the top that says "Console"
+
+Run the command:
+
+`masternode start-alias mn1`
+
+Congratulations, your setup should now be complete! Ask for help in [discord](https://discord.gg/Kxm8TDA) if you need.

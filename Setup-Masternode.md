@@ -8,6 +8,8 @@ Recommended VPS size: 512mb or 1gb RAM
 
 It must be Ubuntu 16.04 (Xenial) - 64bit
 
+If using Vultr, use default settings.
+
 Make sure you have a transaction of exactly 1000 TIN in your desktop cold wallet. This is done by sending yourself 1000 Tin in a single transaction.
 
 

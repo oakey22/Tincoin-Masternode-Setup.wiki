@@ -2,7 +2,7 @@ Welcome to the Tincoin-Masternode-Setup wiki!
 
 **# Preperation**
 
-Get a VPS from a provider like DigitalOcean, Vultr, Linode, etc.
+Get a VPS from a provider like OVH, DigitalOcean, Vultr, Linode, etc.
 
 Recommended VPS size: 512mb or 1gb RAM
 

@@ -1,5 +1,10 @@
 Welcome to the Tincoin-Masternode-Setup wiki!
 
+Please Donate to my TIN address if this has been useful to you.
+
+tS2qa28ZHjkFxuLsxMJ2NDGeW5uEqL92C4
+
+
 **# Preperation**
 
 Get a VPS from a provider like OVH, DigitalOcean, Vultr, Linode, etc.
